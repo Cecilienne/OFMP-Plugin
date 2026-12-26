@@ -1,0 +1,16 @@
+{
+  "name": "ofmp-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plugins, builds and plugin-specific tests for OFMP",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build:image-trace": "node scripts/build/build-image-trace-plugin.mjs",
+    "build:store": "node scripts/build/build-plugin-store.mjs",
+    "test": "node --test --test-isolation=none tests/plugins/ai-chat.test.mjs tests/plugins/collab.test.mjs tests/plugins/collab-plugin.test.mjs tests/plugins/image-trace.test.mjs"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2"
+  }
+}

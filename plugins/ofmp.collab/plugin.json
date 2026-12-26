@@ -1,0 +1,12 @@
+{
+  "id": "ofmp.collab",
+  "name": "协作联机",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "main": "index.js",
+  "styles": [
+    "style.css"
+  ],
+  "description": "通过手动信令建立点对点 WebRTC 连接，使用 Yjs 同步地图核心数据；无需服务器、EasyTier 或 Tailscale。房主生成邀请码，加入者生成应答码，在聊天工具中交换后即可协作编辑。",
+  "author": "OFMP"
+}

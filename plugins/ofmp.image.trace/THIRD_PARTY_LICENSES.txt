@@ -1,0 +1,2 @@
+OFMP Image Trace plugin (ofmp.image.trace) contains only OFMP-authored code.
+It does not bundle third-party runtime libraries or WebAssembly modules.
